@@ -1,0 +1,17 @@
+[project]
+name = "connect-flow"
+version = "1.0.0"
+authors = [
+  { name = "Zachary" },
+]
+description = "A local social networking service"
+readme = "README.md"
+requires-python = ">=3.6"
+
+[tool.black]
+line-length = 80
+skip-string-normalization = true
+target-version = ["py37", "py38"]
+
+[tool.isort]
+profile = "black"
